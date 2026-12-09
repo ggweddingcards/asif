@@ -55,7 +55,7 @@ const EVENTS = [
     venue:"At Home", card:"mehndi-card.jpg", cw:1024, ch:1024,
     q:"Lahore, Pakistan", zoom:13, accent:"#9FD08A" },
   { key:"baraat", ur:"برات", en:"Baraat",
-    date:"17 December 2026", dow:"Thursday", time:"Sehra Bandi 5 PM · Baraat Dep. 6 PM",
+    date:"17 December 2026", dow:"Thursday", time:"Baraat Dep. 6 PM",
     venue:"Grand Event Hall · 813-N Main Poonch Road, Samanabad, Lahore", card:"baraat-card.jpg", cw:1024, ch:1024,
     q:"Grand Event Hall, 813-N Main Poonch Road, Samanabad, Lahore", zoom:16, accent:"#EEA9AE" },
   { key:"walima", ur:"ولیمہ", en:"Walima",
